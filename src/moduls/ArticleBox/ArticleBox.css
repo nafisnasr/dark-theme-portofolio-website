@@ -1,0 +1,19 @@
+/* All ArticleBox Styles */
+.portofolio-box {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    margin: 1rem 0rem;
+}
+
+.portofolio-box .text-box {
+    margin: 1rem 0rem;
+}
+
+.portofolio-box .text-box .title {
+    color: var(--white);
+}
+
+.portofolio-box .text-box p {
+    color: var(--subtext);
+}

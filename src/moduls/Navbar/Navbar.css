@@ -1,0 +1,9 @@
+/* All Navbar Styles */
+.custom-nav {
+    background-color: var(--main-theme);
+}
+
+.custom-nav-item a {
+    color: var(--white) !important;
+}
+

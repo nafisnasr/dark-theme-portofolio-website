@@ -1,0 +1,31 @@
+/* start features styles */
+
+.features {
+    background-color: var(--main-theme);
+    min-height: 30vh;
+    padding: 2rem;
+    position: relative;
+}
+
+
+.features .wrapper {
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.features .logo-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 1rem 0rem;
+    padding: 1rem;
+}
+
+.features .img-bg{
+    position: absolute;
+    bottom: -27rem;
+    left: 0;
+    opacity: .6;
+}

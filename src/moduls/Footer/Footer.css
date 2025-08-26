@@ -1,0 +1,31 @@
+/* All Footer Styles */
+.footer {
+    padding: 2rem;
+    background-color: var(--main-theme);
+}
+
+.footer .wrapper {
+    padding: 1rem;
+}
+
+.footer .social-media {
+    display: flex;
+    align-items: right;
+    justify-content: right;
+    flex-direction: column;
+    color: var(--white);
+    padding: 1rem;
+}
+
+.footer .social-media .social {
+    width: 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+}
+
+.footer .social-media .social .box {
+    margin: 0.5rem;
+    cursor: pointer;
+}

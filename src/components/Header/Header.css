@@ -1,0 +1,87 @@
+/* All Header Styles */
+.header {
+    background-color: var(--main-theme);
+    width: 100%;
+    padding: 2rem;
+}
+
+.header .color-bg-1 {
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.header .color-bg-2 {
+    position: absolute;
+    top: 10rem;
+    left: 0;
+    rotate: -90deg;
+}
+
+.header .wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header .left-col .title-1 {
+    font-size: 2.5rem;
+}
+
+.header .left-col .title-2 {
+    font-size: 4rem;
+    color: #fff;
+    position: absolute;
+    width: 500px;
+}
+
+.header .left-col .title-1,
+.header .left-col p {
+    color: var(--subtext);
+    margin: 1.5rem 0rem;
+}
+
+.header .left-col .devider {
+    height: .5rem;
+    background-color: var(--second-color);
+    width: 80%;
+    margin-top: 7rem;
+}
+
+.header .left-col button {
+    background-color: transparent;
+    border: none;
+    color: var(--second-color);
+    cursor: pointer;
+    margin: 0.5rem 0rem;
+    font-size: 1rem;
+}
+
+.header .center-col img {
+    width: 95%;
+}
+
+.header .right-col .box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin: 2rem 0rem;
+    position: relative;
+    padding: 2rem;
+}
+
+.header .right-col .box .title {
+    width: 40%;
+    position: absolute;
+    top: 0;
+    right: 0;
+    font-size: 1.3rem;
+    color: var(--subtext);
+}
+
+.header .right-col .box .text {
+    font-size: 4rem;
+    color: var(--white);
+    margin: 2rem 0rem;
+}
